@@ -1,0 +1,1 @@
+Here we discuss solving any kind of problem in data structure using c,c++
